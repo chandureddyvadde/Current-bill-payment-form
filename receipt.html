@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Electrical Department - Payment Receipt</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Government Header with Logo -->
+    <header class="gov-header">
+        <div class="container">
+            <div class="gov-logo">
+                <div class="gov-logo-icon">
+                    <i class="fas fa-bolt" style="font-size: 2.5rem; color: var(--accent-yellow);"></i>
+                </div>
+                <div class="gov-logo-text">
+                    <h1><i class="fas fa-shield-alt"></i> Government Electrical Department</h1>
+                    <p><i class="fas fa-map-marker-alt"></i> Official Bill Payment Portal - Secure & Reliable</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bill-payment.html">
+                            <i class="fas fa-credit-card"></i> Bill Payment
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="description.html">
+                            <i class="fas fa-info-circle"></i> About
+                        </a>
+                    </li>
+                </ul>
+                <div class="navbar-nav">
+                    <span class="navbar-text me-3">
+                        <i class="fas fa-user-circle"></i> Welcome, User
+                    </span>
+                    <a class="nav-link" href="index.html">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="row justify-content-center mt-5">
+            <div class="col-lg-8">
+                <!-- Success Message -->
+                <div class="text-center mb-4 fade-in">
+                    <div class="alert alert-success alert-lg bounce-in">
+                        <i class="fas fa-check-circle fa-3x text-success mb-3"></i>
+                        <h3 class="text-success mb-2">Payment Successful!</h3>
+                        <p class="mb-0">Your electricity bill has been paid successfully. Thank you for using our secure payment portal.</p>
+                    </div>
+                </div>
+
+                <!-- Receipt Card -->
+                <div class="card bounce-in">
+                    <div class="card-header">
+                        <h3><i class="fas fa-receipt"></i> Payment Receipt</h3>
+                    </div>
+                    <div class="card-body">
+                        <!-- Receipt Header -->
+                        <div class="text-center mb-4">
+                            <div class="receipt-logo mb-3">
+                                <i class="fas fa-bolt fa-3x text-warning"></i>
+                            </div>
+                            <h4 class="text-primary">Government Electrical Department</h4>
+                            <p class="text-muted mb-0">Official Payment Receipt</p>
+                        </div>
+
+                        <hr class="my-4">
+
+                        <!-- Receipt Details -->
+                        <div id="receiptDetails">
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Receipt Number</label>
+                                    <p class="form-control-plaintext">RCPT202412001</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Payment Date & Time</label>
+                                    <p class="form-control-plaintext">15th December 2024, 14:30:25 IST</p>
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Consumer Number</label>
+                                    <p class="form-control-plaintext">CON123456789</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Consumer Name</label>
+                                    <p class="form-control-plaintext">John Doe</p>
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Service Address</label>
+                                    <p class="form-control-plaintext">123 Main Street, City, State - 500001</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Meter Number</label>
+                                    <p class="form-control-plaintext">MTR987654321</p>
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Bill Month</label>
+                                    <p class="form-control-plaintext">December 2024</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Due Date</label>
+                                    <p class="form-control-plaintext">15th January 2025</p>
+                                </div>
+                            </div>
+
+                            <hr class="my-4">
+
+                            <!-- Payment Summary -->
+                            <div class="payment-summary mb-4">
+                                <h5 class="text-primary mb-3">
+                                    <i class="fas fa-calculator"></i> Payment Summary
+                                </h5>
+                                <div class="row">
+                                    <div class="col-md-8">
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <span>Bill Amount:</span>
+                                            <span>₹2,450.00</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <span>Convenience Fee:</span>
+                                            <span>₹25.00</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <span>GST (18%):</span>
+                                            <span>₹4.50</span>
+                                        </div>
+                                        <hr>
+                                        <div class="d-flex justify-content-between fw-bold fs-5 text-success">
+                                            <span>Total Paid:</span>
+                                            <span>₹2,479.50</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <div class="alert alert-success">
+                                            <i class="fas fa-shield-check fa-2x mb-2"></i>
+                                            <div>Payment Verified</div>
+                                            <small>Transaction ID: TXN123456789</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Payment Method -->
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Payment Method</label>
+                                    <p class="form-control-plaintext">
+                                        <i class="fas fa-credit-card text-primary"></i> Credit Card (**** **** **** 3456)
+                                    </p>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label fw-bold text-primary">Bank/Issuer</label>
+                                    <p class="form-control-plaintext">HDFC Bank</p>
+                                </div>
+                            </div>
+
+                            <!-- Important Notes -->
+                            <div class="alert alert-info">
+                                <h6 class="alert-heading">
+                                    <i class="fas fa-info-circle"></i> Important Information
+                                </h6>
+                                <ul class="mb-0">
+                                    <li>This receipt serves as proof of payment</li>
+                                    <li>Keep this receipt for your records</li>
+                                    <li>Payment will be reflected in your account within 24-48 hours</li>
+                                    <li>For any queries, contact our helpline: 1800-XXX-XXXX</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="text-center mt-4">
+                            <button onclick="window.print()" class="btn btn-primary btn-lg me-3">
+                                <i class="fas fa-print"></i> Print Receipt
+                            </button>
+                            <button onclick="downloadReceipt()" class="btn btn-success btn-lg me-3">
+                                <i class="fas fa-download"></i> Download PDF
+                            </button>
+                            <a href="bill-payment.html" class="btn btn-secondary btn-lg">
+                                <i class="fas fa-credit-card"></i> Make Another Payment
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Next Steps -->
+                <div class="card mt-4 slide-in-left">
+                    <div class="card-header">
+                        <h5><i class="fas fa-arrow-right"></i> What's Next?</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-4 text-center mb-3">
+                                <div class="dashboard-card">
+                                    <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                                    <h6>Email Receipt</h6>
+                                    <p class="small text-muted">Receipt sent to your email</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center mb-3">
+                                <div class="dashboard-card">
+                                    <i class="fas fa-mobile-alt fa-2x text-success mb-3"></i>
+                                    <h6>SMS Confirmation</h6>
+                                    <p class="small text-muted">SMS sent to your mobile</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center mb-3">
+                                <div class="dashboard-card">
+                                    <i class="fas fa-history fa-2x text-info mb-3"></i>
+                                    <h6>Payment History</h6>
+                                    <p class="small text-muted">View in your account</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2">
+                <i class="fas fa-copyright"></i> 2024 Government Electrical Department. All rights reserved.
+            </p>
+            <p class="mb-0 small">
+                <i class="fas fa-phone"></i> Helpline: 1800-XXX-XXXX | 
+                <i class="fas fa-envelope"></i> support@electricdept.gov.in
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/receipt.js"></script>
+
+    <style>
+        .alert-lg {
+            padding: 2rem;
+            border-radius: 20px;
+        }
+
+        .receipt-logo {
+            background: linear-gradient(135deg, var(--accent-yellow), var(--accent-orange));
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            color: white;
+        }
+
+        .payment-summary {
+            background: var(--gray-light);
+            padding: 1.5rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--accent-green);
+        }
+
+        .form-control-plaintext {
+            padding: 0.5rem 0;
+            color: var(--gray-dark);
+            font-weight: 500;
+        }
+
+        @media print {
+            .navbar, .gov-header, .btn, .footer {
+                display: none !important;
+            }
+            
+            .card {
+                border: none !important;
+                box-shadow: none !important;
+            }
+            
+            body {
+                background: white !important;
+            }
+        }
+    </style>
+</body>
+</html> 

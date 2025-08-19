@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Electrical Department - Bill Payment</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Government Header with Logo -->
+    <header class="gov-header">
+        <div class="container">
+            <div class="gov-logo">
+                <div class="gov-logo-icon">
+                    <i class="fas fa-bolt" style="font-size: 2.5rem; color: var(--accent-yellow);"></i>
+                </div>
+                <div class="gov-logo-text">
+                    <h1><i class="fas fa-shield-alt"></i> Government Electrical Department</h1>
+                    <p><i class="fas fa-map-marker-alt"></i> Official Bill Payment Portal - Secure & Reliable</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="bill-payment.html">
+                            <i class="fas fa-credit-card"></i> Bill Payment
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="description.html">
+                            <i class="fas fa-info-circle"></i> About
+                        </a>
+                    </li>
+                </ul>
+                <div class="navbar-nav">
+                    <span class="navbar-text me-3">
+                        <i class="fas fa-user-circle"></i> Welcome, User
+                    </span>
+                    <a class="nav-link" href="index.html">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="row justify-content-center mt-5">
+            <div class="col-lg-10">
+                <!-- Welcome Message -->
+                <div class="text-center mb-4 fade-in">
+                    <h2 class="text-gradient mb-3">
+                        <i class="fas fa-credit-card electric-spark"></i> Electricity Bill Payment
+                    </h2>
+                    <p class="text-muted">Pay your electricity bills securely and conveniently</p>
+                </div>
+
+                <!-- Bill Information Card -->
+                <div class="card mb-4 bounce-in">
+                    <div class="card-header">
+                        <h3><i class="fas fa-file-invoice"></i> Current Bill Details</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Consumer Number</label>
+                                <p class="form-control-plaintext">CON123456789</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Bill Month</label>
+                                <p class="form-control-plaintext">December 2024</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Due Date</label>
+                                <p class="form-control-plaintext text-danger">15th January 2025</p>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label fw-bold">Bill Amount</label>
+                                <p class="form-control-plaintext text-primary fw-bold fs-4">₹2,450.00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle"></i>
+                            <strong>Note:</strong> Late payment may incur additional charges. Pay before the due date to avoid penalties.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payment Form Card -->
+                <div class="card bounce-in">
+                    <div class="card-header">
+                        <h3><i class="fas fa-credit-card"></i> Payment Information</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="paymentForm">
+                            <!-- Payment Method Selection -->
+                            <div class="mb-4">
+                                <h5 class="text-primary mb-3">
+                                    <i class="fas fa-credit-card"></i> Select Payment Method
+                                </h5>
+                                <div class="row">
+                                    <div class="col-md-4 mb-3">
+                                        <div class="form-check payment-method-card">
+                                            <input class="form-check-input" type="radio" name="paymentMethod" id="creditCard" value="creditCard" checked>
+                                            <label class="form-check-label" for="creditCard">
+                                                <i class="fas fa-credit-card fa-2x text-primary mb-2"></i>
+                                                <div>Credit Card</div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <div class="form-check payment-method-card">
+                                            <input class="form-check-input" type="radio" name="paymentMethod" id="debitCard" value="debitCard">
+                                            <label class="form-check-label" for="debitCard">
+                                                <i class="fas fa-credit-card fa-2x text-success mb-2"></i>
+                                                <div>Debit Card</div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <div class="form-check payment-method-card">
+                                            <input class="form-check-input" type="radio" name="paymentMethod" id="netBanking" value="netBanking">
+                                            <label class="form-check-label" for="netBanking">
+                                                <i class="fas fa-university fa-2x text-info mb-2"></i>
+                                                <div>Net Banking</div>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card Details -->
+                            <div id="cardDetails" class="mb-4">
+                                <h5 class="text-primary mb-3">
+                                    <i class="fas fa-credit-card"></i> Card Details
+                                </h5>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="cardNumber" class="form-label">
+                                            <i class="fas fa-credit-card text-primary"></i> Card Number
+                                        </label>
+                                        <input type="text" class="form-control" id="cardNumber" 
+                                               placeholder="1234 5678 9012 3456" maxlength="19" required>
+                                    </div>
+                                    <div class="col-md-3 mb-3">
+                                        <label for="expiryDate" class="form-label">
+                                            <i class="fas fa-calendar text-primary"></i> Expiry Date
+                                        </label>
+                                        <input type="text" class="form-control" id="expiryDate" 
+                                               placeholder="MM/YY" maxlength="5" required>
+                                    </div>
+                                    <div class="col-md-3 mb-3">
+                                        <label for="cvv" class="form-label">
+                                            <i class="fas fa-lock text-primary"></i> CVV
+                                        </label>
+                                        <input type="text" class="form-control" id="cvv" 
+                                               placeholder="123" maxlength="4" required>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="cardHolderName" class="form-label">
+                                            <i class="fas fa-user text-primary"></i> Card Holder Name
+                                        </label>
+                                        <input type="text" class="form-control" id="cardHolderName" 
+                                               placeholder="Enter card holder name" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label">
+                                            <i class="fas fa-envelope text-primary"></i> Email for Receipt
+                                        </label>
+                                        <input type="email" class="form-control" id="email" 
+                                               placeholder="Enter email address" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Payment Summary -->
+                            <div class="mb-4">
+                                <h5 class="text-primary mb-3">
+                                    <i class="fas fa-calculator"></i> Payment Summary
+                                </h5>
+                                <div class="row">
+                                    <div class="col-md-8">
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <span>Bill Amount:</span>
+                                            <span>₹2,450.00</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <span>Convenience Fee:</span>
+                                            <span>₹25.00</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between mb-2">
+                                            <span>GST (18%):</span>
+                                            <span>₹4.50</span>
+                                        </div>
+                                        <hr>
+                                        <div class="d-flex justify-content-between fw-bold fs-5">
+                                            <span>Total Amount:</span>
+                                            <span class="text-primary">₹2,479.50</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 text-center">
+                                        <div class="alert alert-success">
+                                            <i class="fas fa-shield-alt fa-2x mb-2"></i>
+                                            <div>Secure Payment</div>
+                                            <small>256-bit SSL encryption</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Terms and Submit -->
+                            <div class="mb-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                                    <label class="form-check-label" for="agreeTerms">
+                                        I agree to the <a href="#" class="text-decoration-none">Terms & Conditions</a> and authorize the payment
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-lock"></i> Pay Securely ₹2,479.50
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Security Features -->
+                <div class="row mt-5 slide-in-left">
+                    <div class="col-md-4 text-center mb-3">
+                        <div class="dashboard-card">
+                            <i class="fas fa-shield-alt fa-2x text-success mb-3"></i>
+                            <h5>Bank-Grade Security</h5>
+                            <p class="small text-muted">256-bit SSL encryption for all transactions</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center mb-3">
+                        <div class="dashboard-card">
+                            <i class="fas fa-clock fa-2x text-primary mb-3"></i>
+                            <h5>Instant Processing</h5>
+                            <p class="small text-muted">Get confirmation within seconds</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center mb-3">
+                        <div class="dashboard-card">
+                            <i class="fas fa-receipt fa-2x text-warning mb-3"></i>
+                            <h5>Digital Receipt</h5>
+                            <p class="small text-muted">Email receipt sent immediately</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-2">
+                <i class="fas fa-copyright"></i> 2024 Government Electrical Department. All rights reserved.
+            </p>
+            <p class="mb-0 small">
+                <i class="fas fa-phone"></i> Helpline: 1800-XXX-XXXX | 
+                <i class="fas fa-envelope"></i> support@electricdept.gov.in
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/bill-payment.js"></script>
+
+    <style>
+        .payment-method-card {
+            border: 2px solid #e2e8f0;
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .payment-method-card:hover {
+            border-color: var(--secondary-electric);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.1);
+        }
+
+        .payment-method-card input[type="radio"]:checked + label {
+            color: var(--primary-electric);
+        }
+
+        .payment-method-card input[type="radio"]:checked {
+            accent-color: var(--primary-electric);
+        }
+
+        .form-control-plaintext {
+            padding: 0.5rem 0;
+            color: var(--gray-dark);
+            font-weight: 500;
+        }
+    </style>
+</body>
+</html> 
